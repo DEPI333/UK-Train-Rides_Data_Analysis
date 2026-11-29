@@ -19,7 +19,7 @@ The analysis is delivered as an interactive **Power BI report** with a cover pag
 # 4. Work Plan
 
 1. **Data Collection:** Gather the train journey dataset and identify the available data fields.
-2. **Data Cleaning:** Check for missing values, duplicate records, inconsistent formats, and data quality issues. The cleaned CSV files are imported into a SQL database.
+2. **Data Cleaning:** Check for missing values, duplicate records, inconsistent formats, and data quality issues using Excel Power Query. The cleaned CSV files are imported into a SQL database.
 3. **Exploratory Data Analysis:** Explore the dataset to identify trends, patterns, and relationships.
 4. **KPI Analysis:** Calculate relevant metrics based on the available data. The cleaned tables are modeled in Power BI and the KPIs are built as DAX measures.
 5. **Data Visualization:** Create charts, graphs, and dashboards to communicate the findings. The Power BI report contains:
@@ -32,7 +32,7 @@ The analysis is delivered as an interactive **Power BI report** with a cover pag
 6. **Insights and Recommendations:** Summarize the main findings and suggest improvements where supported by the analysis.
 7. **Final Documentation:** Organize the project files and prepare the final report and GitHub repository.
 
-**Tools:** SQL, Power BI, DAX, GitHub.
+**Tools:** Excel (Power Query), SQL, Power BI, DAX, GitHub.
 
 # 5. Roles & Responsibilities
 
