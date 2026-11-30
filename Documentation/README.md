@@ -1,3 +1,19 @@
+## Project Planning Documentation:
+
+**Project Overview & Problem Statement:** Analysis of 31,653 UK train journey records across 64 routes, covering how passengers book and pay, where delays and cancellations happen, and how disruption affects ticket revenue and refunds.
+
+**Objectives & Scope:** Data cleaning and star schema design, TiDB Cloud database setup, Power BI modeling with DAX, four analysis dashboards, and what is included and excluded from the project.
+
+**Tools, Team & Timeline:** Excel Power Query, TiDB Cloud and SQL, Power BI and DAX, GitHub, team responsibilities, and the four project stages from data audit to final documentation.
+
+## Stakeholder Analysis Documentation:
+
+**Stakeholder Identification:** Executive leadership, rail operations, commercial and sales, customer service and refunds, passengers, the data team, and project evaluators.
+
+**Needs & Expectations:** What each group needs from the data and which dashboard serves it best.
+
+**Power-Interest Matrix & Engagement Strategy:** Each stakeholder placed by power and interest, with a plan to manage closely, keep satisfied, keep informed or monitor.
+
 ## Excel Power Query Cleaning Documentation:
 
 Extraction & schema typing: Automated data ingestion with explicit type transformations.
@@ -6,6 +22,7 @@ Data consistency fixes: Correcting delay logic when scheduled and actual arrival
 Missing value handling: Imputing missing railcards (No Railcard), delay reasons (No Delay), and cancelled arrival times.
 Surrogate key creation: Generating composite primary/foreign keys (Ticket_ID, Route_Key).
 Star Schema dimensional modeling: Splitting the flat file into Fact_Journey, Dim_Ticket, Dim_Route, and Dim_Date.
+
 
 ## Cloud Database & Power BI Connection Documentation (TiDB Cloud):
 
@@ -32,7 +49,6 @@ Star Schema dimensional modeling: Splitting the flat file into Fact_Journey, Dim
 **Revenue at Risk & Refund Analysis:** Disrupted ticket value, refunded and unclaimed refund value, net revenue kept, critical routes, and refund rates by status, ticket type, channel, payment method and price band.
 
 **Route Detail (Tooltip):** Per-route journeys, revenue share, disruption rate, top delay reason and refunded value.
-
 
 
 ## Final Dashboard Analysis Documentation:
