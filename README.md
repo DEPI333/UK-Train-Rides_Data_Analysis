@@ -86,7 +86,7 @@ The project analyzes the following indicators, all calculated as DAX measures in
 
 # 8. Project Files
 
-- **Power BI report:** `DEPI_Project_New_Version_2.pbix`
+- **Power BI report:** Final Project .pbix
 - **Dataset:** https://drive.google.com/drive/folders/1XNX8ZPRH2I6kxFuKnymWEmfcLZABFcSu?usp=sharing
 
 This project was completed as part of the Digital Egypt Pioneers Initiative (DEPI).
