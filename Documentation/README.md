@@ -1,12 +1,4 @@
-## Analytical Questions & Business Scope Documentation:
-
-Sales & Revenue Performance: Revenue trends (daily/weekly/MoM), route profitability, top-10 route Pareto analysis, and railcard pricing dynamics.
-Customer Purchasing Behavior: Online vs. station split, payment preferences, booking lead-time analysis, and peak transaction hours.Ticket & Product Mix: Class distribution (First vs. Standard), volume vs. revenue contribution, and railcard utilization across ticket types.
-Route & Station Network: Busiest network hubs, route pairing balance ($A \to B$ vs. $B \to A$), and high-volume commercial bottlenecks.Punctuality & Delay Analysis: On-time rates, delay distributions, root-cause clustering (signals, staffing, weather), and peak-hour operational impacts.
-Refunds & Operational Impact: Refund request rates across delay severity brackets, revenue at risk, and delay-reason correlation.
-
-
-## Power Query Documentation:
+## Excel Power Query Cleaning Documentation:
 
 Extraction & schema typing: Automated data ingestion with explicit type transformations.
 Text standardization: Cleaning and consolidating journey status, delay reasons, and station names.
@@ -15,17 +7,43 @@ Missing value handling: Imputing missing railcards (No Railcard), delay reasons 
 Surrogate key creation: Generating composite primary/foreign keys (Ticket_ID, Route_Key).
 Star Schema dimensional modeling: Splitting the flat file into Fact_Journey, Dim_Ticket, Dim_Route, and Dim_Date.
 
-## Database Documentation:
+## Cloud Database & Power BI Connection Documentation (TiDB Cloud):
 
-The project uses a MySQL relational database hosted on FreeSQLDatabase.com, containing three dimension tables and one central fact table.
+**Data Pipeline:** Cleaned Excel file (4 sheets) exported to CSV, loaded into a TiDB Cloud database (`railway_db`), and connected to Power BI as the live source of the dashboards.
 
-The database consists of 31,886 records across four tables and is integrated with Power BI for data modeling and analytical reporting.
+**Database Design (Star Schema):** One fact table, `Fact_Journey` (31,653 rows), and three dimension tables: `Dim_Date` (145), `Dim_Route` (64) and `Dim_Ticket` (24), with primary keys, data types and ENUM constraints defined in SQL.
 
-Database Documentation includes:
-- Database architecture and table definitions.
-- Column names and data types.
-- Primary keys and logical relationships.
-- Database record counts.
-- SQL validation and data integrity queries.
-- Power BI database integration.
+**Data Loading & Validation:** Pre-load checks (key uniqueness, no empty values, no orphan rows), CSV import in dimension-first order, and row-count verification against the Excel file.
+
+**Power BI Connection & Model:** MySQL connector setup, Power Query (M) code for each table, and one-to-many relationships from each dimension to the fact table, including an active journey-date and an inactive purchase-date relationship to `Dim_Date`.
+
+**Troubleshooting Log:** Authentication, import and SQL Editor issues with their causes and fixes.
+
+
+
+## Analytical Questions Documentation (Power BI Dashboards):
+
+**Sales Performance & Ticket Revenue:** Total sales, transactions and average transaction value, daily sales and MoM growth, online vs. station share, payment methods, railcard usage and ticket type/class contribution.
+
+**Trip Behavior Analysis:** Journeys by hour, day type and day of the week, busiest departure and arrival stations, price band distribution, and payment and booking channel mix.
+
+**Route & Time Risk Analysis:** Delayed and cancelled journey rates, average delay minutes, route-level disruption (Pareto view), hourly status patterns, and delay and cancellation reasons.
+
+**Revenue at Risk & Refund Analysis:** Disrupted ticket value, refunded and unclaimed refund value, net revenue kept, critical routes, and refund rates by status, ticket type, channel, payment method and price band.
+
+**Route Detail (Tooltip):** Per-route journeys, revenue share, disruption rate, top delay reason and refunded value.
+
+
+
+## Final Dashboard Analysis Documentation:
+
+Page-by-page analysis of the four Power BI dashboards. Each page follows the same structure: Problem, Main Goal, KPIs & Cards, Charts, 5 Insights, 3 Recommendations and Conclusion.
+
+**Trip Behavior Analysis:** Credit card and online booking dominance, 6 AM and 6 PM peak hours, Standard and Advance ticket concentration, and Birmingham New Street and Manchester Piccadilly as the busiest hubs.
+
+**Route & Time Risk Analysis:** Disruption concentrated in a few routes (top 10 = 85.87%), the longest average delays, weather as the main delay cause, and morning and evening disruption spikes.
+
+**Revenue at Risk & Refund Analysis:** 23.1% of revenue at risk, 2 critical routes holding 68.68% of it, and a 73.28% refund gap.
+
+**Sales Performance & Ticket Revenue:** 742K total sales, non-railcard travelers as the main revenue source, online and credit card leadership, and ticket type and class pricing patterns.
 
