@@ -84,7 +84,7 @@ The project analyzes the following indicators, all calculated as DAX measures in
 
 # 8. Project Files
 
-- **Power BI report:** Final Project .pbix
+- **Power BI report:** https://github.com/DEPI333/UK-Train-Rides_Data_Analysis/blob/main/Final%20Project%20.pbix
 - **Dataset:** https://drive.google.com/drive/folders/1XNX8ZPRH2I6kxFuKnymWEmfcLZABFcSu?usp=sharing
 
 This project was completed as part of the Digital Egypt Pioneers Initiative (DEPI).
