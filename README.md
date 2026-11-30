@@ -82,8 +82,6 @@ The project analyzes the following indicators, all calculated as DAX measures in
 
 **Instructor Name:** Mohamed Ahmed Saad
 
-**GitHub Repository:** https://github.com/DEPI333/UK-Train-Rides
-
 # 8. Project Files
 
 - **Power BI report:** Final Project .pbix
