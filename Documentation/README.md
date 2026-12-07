@@ -2,7 +2,7 @@
 
 **Project Overview & Problem Statement:** Analysis of 31,653 UK train journey records across 64 routes, covering how passengers book and pay, where delays and cancellations happen, and how disruption affects ticket revenue and refunds.
 
-**Objectives & Scope:** Data cleaning and star schema design, TiDB Cloud database setup, Power BI modeling with DAX, four analysis dashboards, and what is included and excluded from the project.
+**Objectives & Scope:** Data cleaning and star schema design, TiDB Cloud database setup, Power BI modeling with DAX, five analysis dashboards, and what is included and excluded from the project.
 
 **Tools, Team & Timeline:** Excel Power Query, TiDB Cloud and SQL, Power BI and DAX, GitHub, team responsibilities, and the four project stages from data audit to final documentation.
 
@@ -10,7 +10,7 @@
 
 **Stakeholder Identification:** Executive leadership, rail operations, commercial and sales, customer service and refunds, passengers, the data team, and project evaluators.
 
-**Needs & Expectations:** What each group needs from the data and which dashboard serves it best.
+**Needs & Expectations:** What each group needs from the data and which of the five dashboards serves it best.
 
 **Power-Interest Matrix & Engagement Strategy:** Each stakeholder placed by power and interest, with a plan to manage closely, keep satisfied, keep informed or monitor.
 
@@ -53,13 +53,14 @@ Star Schema dimensional modeling: Splitting the flat file into Fact_Journey, Dim
 
 ## Final Dashboard Analysis Documentation:
 
-Page-by-page analysis of the four Power BI dashboards. Each page follows the same structure: Problem, Main Goal, KPIs & Cards, Charts, 5 Insights, 3 Recommendations and Conclusion.
+Page-by-page analysis of the five Power BI analysis dashboards. Each page follows the same structure: Problem, Main Goal, KPIs & Cards, Charts, 5 Insights, 3 Recommendations and Conclusion.
 
 **Trip Behavior Analysis:** Credit card and online booking dominance, 6 AM and 6 PM peak hours, Standard and Advance ticket concentration, and Birmingham New Street and Manchester Piccadilly as the busiest hubs.
 
-**Route & Time Risk Analysis:** Disruption concentrated in a few routes (top 10 = 85.87%), the longest average delays, weather as the main delay cause, and morning and evening disruption spikes.
+**Route Performance Analysis:** Disruption concentrated in a few routes (top 10 = 85.87%), the longest average delays, weather as the main delay cause, and morning and evening disruption spikes.
+
+**Arrival & Delay Analysis:** 92.36% on-time arrivals and 6.32% arriving 15+ minutes late, a 42.55-minute average delay (37-minute median) with a 180-minute worst case, Signal Failure and Staff Shortage as the longest-lasting causes, and Anytime tickets with the lowest on-time share.
 
 **Revenue at Risk & Refund Analysis:** 23.1% of revenue at risk, 2 critical routes holding 68.68% of it, and a 73.28% refund gap.
 
 **Sales Performance & Ticket Revenue:** 742K total sales, non-railcard travelers as the main revenue source, online and credit card leadership, and ticket type and class pricing patterns.
-
