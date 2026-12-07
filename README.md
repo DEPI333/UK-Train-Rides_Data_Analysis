@@ -24,11 +24,11 @@ The analysis is delivered as an interactive **Power BI report** with a cover pag
 4. **KPI Analysis:** Calculate relevant metrics based on the available data. The cleaned tables are modeled in Power BI and the KPIs are built as DAX measures.
 5. **Data Visualization:** Create charts, graphs, and dashboards to communicate the findings. The Power BI report contains:
    - **Cover:** project landing page with navigation.
-   - **Sales Performance & Ticket Revenue:** sales over time, sales by ticket type and class, purchase channel, payment method, railcard usage.
    - **Trip Behavior Analysis:** journey volumes by day type (workday, weekend, holiday), departure hour, station and destination, payment methods, ticket type and class.
    - **Route Performance Analysis:** delays and cancellations by route, hour and delay reason.
    - **Arrival & Delay Analysis:** punctuality and delay severity of journeys that actually arrived (cancelled journeys excluded): late and on-time arrivals, average and longest delay, delay by reason, arrival hour, ticket type and route.
    - **Revenue at Risk & Refund Analysis:** disrupted ticket value, refunds, unclaimed refunds, critical routes (Pareto view).
+   -  - **Sales Performance & Ticket Revenue:** sales over time, sales by ticket type and class, purchase channel, payment method, railcard usage.
    - **Route tooltip:** hover tooltip with route-level revenue, disruption rate, refunded value and top delay reason.
 6. **Insights and Recommendations:** Summarize the main findings and suggest improvements where supported by the analysis.
 7. **Final Documentation:** Organize the project files and prepare the final report and GitHub repository.
@@ -49,13 +49,6 @@ The analysis is delivered as an interactive **Power BI report** with a cover pag
 # 6. KPIs (Key Performance Indicators)
 
 The project analyzes the following indicators, all calculated as DAX measures in the Power BI report.
-
-**Sales & ticket revenue**
-- Total ticket sales, total transactions, average transaction value, average ticket price, average daily sales
-- Month-over-month sales growth %
-- Online sales share %, channel share %, railcard usage %
-- Weekend travel share, peak hour, average booking lead time
-- Sales contribution % by ticket type and class
 
 **Journey volume & behavior**
 - Total number of train journeys
@@ -85,17 +78,23 @@ The project analyzes the following indicators, all calculated as DAX measures in
 - Net revenue kept %
 - Critical routes count, critical revenue share %, top 10 routes revenue share %
 
+ **Sales & ticket revenue**
+- Total ticket sales, total transactions, average transaction value, average ticket price, average daily sales
+- Month-over-month sales growth %
+- Online sales share %, channel share %, railcard usage %
+- Weekend travel share, peak hour, average booking lead time
+- Sales contribution % by ticket type and class
+
 **Filters available in the dashboards:** date, month, day, ticket type, ticket class, purchase type, payment method, railcard, price band, journey status, reason for delay.
 
 # 7. Instructor
 
 **Instructor Name:** Mohamed Ahmed Saad
 
-**GitHub Repository:** https://github.com/DEPI333/UK-Train-Rides
 
 # 8. Project Files
 
-- **Power BI report:** `DEPI_Project_New_Version_2.pbix`
+- **Power BI report:** https://drive.google.com/drive/folders/1VUVL7r9CYfAI-Ec01a4bi7La_xjsSUOm?usp=sharing
 - **Dataset:** https://drive.google.com/drive/folders/1FaBUFd3z6LyFLRIeLrd5yWVeJwPt7K-o?usp=sharing
 
 This project was completed as part of the Digital Egypt Pioneers Initiative (DEPI).
