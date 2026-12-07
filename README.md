@@ -6,7 +6,7 @@
 
 This project focuses on analyzing UK train journey data to understand travel patterns, ticket sales, passenger demand, and railway performance. The goal is to extract useful insights from the data and present them through clear visualizations and reports to support better understanding and decision-making.
 
-The analysis is delivered as an interactive **Power BI report** with a cover page and **four analytical dashboards**: Sales Performance & Ticket Revenue, Trip Behavior Analysis, Route & Time Risk Analysis, and Revenue at Risk & Refund Analysis.
+The analysis is delivered as an interactive **Power BI report** with a cover page and **five analytical dashboards**: Trip Behavior Analysis, Route Performance Analysis, Arrival & Delay Analysis, Revenue at Risk & Refund Analysis, and Sales Performance & Ticket Revenue.
 
 # 3. Team Members
 
@@ -26,7 +26,8 @@ The analysis is delivered as an interactive **Power BI report** with a cover pag
    - **Cover:** project landing page with navigation.
    - **Sales Performance & Ticket Revenue:** sales over time, sales by ticket type and class, purchase channel, payment method, railcard usage.
    - **Trip Behavior Analysis:** journey volumes by day type (workday, weekend, holiday), departure hour, station and destination, payment methods, ticket type and class.
-   - **Route & Time Risk Analysis:** delays and cancellations by route, hour and delay reason.
+   - **Route Performance Analysis:** delays and cancellations by route, hour and delay reason.
+   - **Arrival & Delay Analysis:** punctuality and delay severity of journeys that actually arrived (cancelled journeys excluded): late and on-time arrivals, average and longest delay, delay by reason, arrival hour, ticket type and route.
    - **Revenue at Risk & Refund Analysis:** disrupted ticket value, refunds, unclaimed refunds, critical routes (Pareto view).
    - **Route tooltip:** hover tooltip with route-level revenue, disruption rate, refunded value and top delay reason.
 6. **Insights and Recommendations:** Summarize the main findings and suggest improvements where supported by the analysis.
@@ -38,7 +39,9 @@ The analysis is delivered as an interactive **Power BI report** with a cover pag
 
 | Member | Responsibility |
 |---|---|
-| Jana Gamal & Jana Ahmed | Data Cleaning + Route Performance Analysis |
+| Jana Gamal & Jana Ahmed | Data Cleaning (shared) |
+| Jana Gamal | Route Performance Analysis Dashboard Page |
+| Jana Ahmed | Arrival & Delay Analysis Dashboard Page |
 | Fatima Mahmoud | Landing Page + Trip Behavior Analysis |
 | Habiba Rasheed | SQL Database + Revenue at Risk & Refund Analysis |
 | Moemena Magdy | Sales Performance & Ticket Revenue Dashboard Page |
@@ -68,6 +71,12 @@ The project analyzes the following indicators, all calculated as DAX measures in
 - Delayed and cancelled ticket value (and % of total)
 - Total routes and cumulative route share
 
+**Arrival & delay analysis**
+- Late arrivals (15+ minutes) and late arrival share %
+- On-time arrival journeys and on-time arrival rate %
+- Average and median delay minutes, longest delay, delays over 2 hours
+- Severe journeys and severe delay rate %
+
 **Revenue at risk & refunds**
 - Total disrupted ticket value and %
 - Journey disruption rate %
@@ -82,9 +91,11 @@ The project analyzes the following indicators, all calculated as DAX measures in
 
 **Instructor Name:** Mohamed Ahmed Saad
 
+**GitHub Repository:** https://github.com/DEPI333/UK-Train-Rides
+
 # 8. Project Files
 
-- **Power BI report:** https://drive.google.com/drive/folders/1VUVL7r9CYfAI-Ec01a4bi7La_xjsSUOm?usp=sharing
-- **Dataset:** https://drive.google.com/drive/folders/1XNX8ZPRH2I6kxFuKnymWEmfcLZABFcSu?usp=sharing
+- **Power BI report:** `DEPI_Project_New_Version_2.pbix`
+- **Dataset:** https://drive.google.com/drive/folders/1FaBUFd3z6LyFLRIeLrd5yWVeJwPt7K-o?usp=sharing
 
 This project was completed as part of the Digital Egypt Pioneers Initiative (DEPI).
