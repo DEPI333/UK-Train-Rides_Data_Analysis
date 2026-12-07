@@ -28,7 +28,7 @@ The analysis is delivered as an interactive **Power BI report** with a cover pag
    - **Route Performance Analysis:** delays and cancellations by route, hour and delay reason.
    - **Arrival & Delay Analysis:** punctuality and delay severity of journeys that actually arrived (cancelled journeys excluded): late and on-time arrivals, average and longest delay, delay by reason, arrival hour, ticket type and route.
    - **Revenue at Risk & Refund Analysis:** disrupted ticket value, refunds, unclaimed refunds, critical routes (Pareto view).
-   -  - **Sales Performance & Ticket Revenue:** sales over time, sales by ticket type and class, purchase channel, payment method, railcard usage.
+   - **Sales Performance & Ticket Revenue:** sales over time, sales by ticket type and class, purchase channel, payment method, railcard usage.
    - **Route tooltip:** hover tooltip with route-level revenue, disruption rate, refunded value and top delay reason.
 6. **Insights and Recommendations:** Summarize the main findings and suggest improvements where supported by the analysis.
 7. **Final Documentation:** Organize the project files and prepare the final report and GitHub repository.
