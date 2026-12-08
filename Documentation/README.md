@@ -44,7 +44,9 @@ Star Schema dimensional modeling: Splitting the flat file into Fact_Journey, Dim
 
 **Trip Behavior Analysis:** Journeys by hour, day type and day of the week, busiest departure and arrival stations, price band distribution, and payment and booking channel mix.
 
-**Route & Time Risk Analysis:** Delayed and cancelled journey rates, average delay minutes, route-level disruption (Pareto view), hourly status patterns, and delay and cancellation reasons.
+**Route Performance Analysis:** Delayed and cancelled journey rates, average delay minutes, route-level disruption (Pareto view), hourly status patterns, and delay and cancellation reasons.
+
+**Arrival & Delay Analysis:** On-time and late arrival rates, average and median delay, severe and over-2-hour delays, average delay by reason and arrival hour, delay severity mix by ticket type, and volume versus delay by route.
 
 **Revenue at Risk & Refund Analysis:** Disrupted ticket value, refunded and unclaimed refund value, net revenue kept, critical routes, and refund rates by status, ticket type, channel, payment method and price band.
 
