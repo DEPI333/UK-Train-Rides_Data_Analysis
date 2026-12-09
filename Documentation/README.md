@@ -53,6 +53,22 @@ Star Schema dimensional modeling: Splitting the flat file into Fact_Journey, Dim
 **Route Detail (Tooltip):** Per-route journeys, revenue share, disruption rate, top delay reason and refunded value.
 
 
+## Power BI Technical & Analytical Documentation:
+
+Technical reference for the full Power BI report. Each page is documented in the same nine parts: Dashboard Overview & Business Problem, KPI Architecture, Chart-by-Chart Breakdown, Filters & Slicer Panel, Bookmarks & Navigation, Interactive Features, DAX Measures, Data Fields & Model Tables, and End-to-End Workflow.
+
+**Landing Page:** Cover design, the six navigation buttons and the seven-tab report structure.
+
+**Trip Behavior Analysis:** Combined KPI cards, multi-state charts with AM/PM, arrival/departure, month/day and class/type bookmarks, the filter drawer, and the DAX for the payment, channel and day-type measures.
+
+**Route Performance Analysis:** Delay and cancellation KPIs, the six route, hour and reason charts, seven slicers, and the DAX for delayed and cancelled journeys and ticket value.
+
+**Arrival & Delay Analysis:** Arrival punctuality KPIs (late arrivals, on-time rate, average and median delay, severe journeys, longest delay), six charts, six slicers, and the DAX for the arrival measures and the Delay_Minutes column.
+
+**Revenue at Risk & Refund Analysis:** Revenue at risk, refund and critical-route KPIs, eight charts, eight slicers, and the related DAX measures.
+
+**Sales Performance & Ticket Revenue:** Sales, growth, channel and railcard KPIs, six charts, five slicers, and the related DAX measures.
+
 ## Final Dashboard Analysis Documentation:
 
 Page-by-page analysis of the five Power BI analysis dashboards. Each page follows the same structure: Problem, Main Goal, KPIs & Cards, Charts, 5 Insights, 3 Recommendations and Conclusion.
